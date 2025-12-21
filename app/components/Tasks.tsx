@@ -2,12 +2,11 @@ import { type ReactNode } from 'react'
 
 import { getTasks, addTask } from '../../lib/tasks'
 
-export default async function Contacts() {
+export default async function Tasks() {
     const tasks = await getTasks()
     return (
         <section className="relative max-w-[1000px] mx-auto my-[40px] p-[30px] bg-white rounded-[8px] shadow-[0_2px_10px_rgba(0,0,0,0.1)]">
             
-            {/* + Button */}
             <form action={addTask}>
                 <label>
                     New task: <input name="title" />

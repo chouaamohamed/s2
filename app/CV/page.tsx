@@ -1,9 +1,7 @@
 export default function PageCV() {
   return (
-    // Conteneur principal centré avec un peu de marge
-    <div style={{ maxWidth: '800px', margin: '0 auto', padding: '20px', fontFamily: 'sans-serif' }}>
+    <div style={{ maxWidth: '800px', margin: '0 auto', padding: '20px' }}>
 
-      {/* --- EN-TÊTE --- */}
       <header style={{ borderBottom: '1px solid #ccc', paddingBottom: '20px', marginBottom: '20px' }}>
         <h1 style={{fontSize: '1.6rem', margin: 0 }}>Mohamed Chouaa</h1>
         <p style={{ fontSize: '1.2rem', color: '#666' }}>Étudiant à l'ECAM</p>
@@ -14,7 +12,6 @@ export default function PageCV() {
         </p>
       </header>
 
-      {/* --- FORMATION --- */}
       <section style={{ marginBottom: '30px' }}>
         <h2>Formation</h2>
         <div>
@@ -23,14 +20,12 @@ export default function PageCV() {
         </div>
       </section>
 
-      {/* --- COMPÉTENCES --- */}
       <section>
         <h2>Compétences</h2>
         <ul>
-          <li>Javascript / React</li>
+          <li>Python</li>
           <li>HTML / CSS</li>
-          <li>Anglais (Courant)</li>
-          <li>Pack Office</li>
+          <li>C#</li>
         </ul>
       </section>
 

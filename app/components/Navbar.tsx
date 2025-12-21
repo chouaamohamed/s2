@@ -22,7 +22,6 @@ export default function Page() {
             <NavLink href="#skills">Skills</NavLink>
             <NavLink href="#experience">Experience</NavLink>
             <NavLink href="#contact">Contact</NavLink>
-            <NavLink href="#contact2">Contact2</NavLink>
         </ul>
         </nav>
   )
